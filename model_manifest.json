@@ -7,9 +7,9 @@
   "license": "MIT",
   "repo_url": "https://github.com/AmadeusCreator/Poker-miracle3",
   "repo_commit": "",
-  "artifact_sha256": "83c609ed4dcb08b40add09c7455f804dadbdd30e1f1c58b3ac5c47d9cb3eed53",
+  "artifact_sha256": "82734a70f47158fc0dad88cd5cac08feb566374b8f9bbe8c43d9e8ba8064ca19",
   "artifact_basename": "current.joblib",
-  "implementation_sha256": "3e7b10325f619cce5267832394c37898501fd187b9cfbce2c8d2736a50ec62c0",
+  "implementation_sha256": "1f93b99990087af45605cf9408852a2a7991b7e7d84bfe6541ee981e4986a0e8",
   "implementation_files": [
     "neurons/miner.py",
     "poker44_ml/inference.py",
